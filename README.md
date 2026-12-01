@@ -170,8 +170,7 @@ An authorizer has a function signature of
 from django.http import HttpRequest
 
 
-def example_authorizer(request: HttpRequest, **view_kwargs: dict) -> bool:
-    ...
+def example_authorizer(request: HttpRequest, **view_kwargs: dict) -> bool: ...
 ```
 
 The authorizer evaluates the incoming request and view information
@@ -190,8 +189,7 @@ from .authorizers import example_authorizer
 
 
 @authorize(example_authorizer)
-def example_view(request):
-    ...
+def example_view(request): ...
 ```
 
 To use `authorize` on a class-based view,
